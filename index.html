@@ -109,7 +109,7 @@
           <p><strong class="text-indigo-600">Nada :</strong> What are you doing tomorrow?</p>
           <p class="flex flex-wrap items-center gap-2">
             <strong class="text-pink-600">Amira :</strong> I'm going to the 
-            <select name="q2_1" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
+            <select id="q2_1" name="q2_1" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
               <option value="">(1) Choose...</option>
               <option value="bones">bones</option>
               <option value="heavy">heavy</option>
@@ -122,7 +122,7 @@
           <p><strong class="text-indigo-600">Nada :</strong> What will you take with you?</p>
           <p class="flex flex-wrap items-center gap-2">
             <strong class="text-pink-600">Amira :</strong> I'll take a 
-            <select name="q2_2" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
+            <select id="q2_2" name="q2_2" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
               <option value="">(2) Choose...</option>
               <option value="bones">bones</option>
               <option value="heavy">heavy</option>
@@ -134,7 +134,7 @@
           </p>
           <p class="flex flex-wrap items-center gap-2">
             <strong class="text-indigo-600">Nada :</strong> What would you do if you found dinosaur 
-            <select name="q2_3" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
+            <select id="q2_3" name="q2_3" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
               <option value="">(3) Choose...</option>
               <option value="bones">bones</option>
               <option value="heavy">heavy</option>
@@ -146,7 +146,7 @@
           </p>
           <p class="flex flex-wrap items-center gap-2">
             <strong class="text-pink-600">Amira :</strong> I would 
-            <select name="q2_4" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
+            <select id="q2_4" name="q2_4" required class="px-3 py-1 rounded-xl border-2 border-emerald-300 bg-white font-bold text-emerald-700 focus:outline-none focus:border-emerald-600">
               <option value="">(4) Choose...</option>
               <option value="bones">bones</option>
               <option value="heavy">heavy</option>
@@ -222,12 +222,12 @@
         <h3 class="font-bold text-sky-700 text-lg mb-4">B. Answer the following questions.</h3>
         <div class="space-y-4">
           <div class="p-4 rounded-2xl bg-slate-50">
-            <label class="block font-bold text-slate-800 mb-2">3. What is a mine?</label>
-            <input type="text" name="q3_3" required placeholder="Write your answer from the text..." class="w-full p-3 rounded-xl border-2 border-slate-200 focus:border-sky-500 focus:outline-none bg-white" />
+            <label for="q3_3" class="block font-bold text-slate-800 mb-2">3. What is a mine?</label>
+            <input type="text" id="q3_3" name="q3_3" required placeholder="Write your answer from the text..." class="w-full p-3 rounded-xl border-2 border-slate-200 focus:border-sky-500 focus:outline-none bg-white" />
           </div>
           <div class="p-4 rounded-2xl bg-slate-50">
-            <label class="block font-bold text-slate-800 mb-2">4. What happens when we burn fossil fuels?</label>
-            <input type="text" name="q3_4" required placeholder="Write your answer from the text..." class="w-full p-3 rounded-xl border-2 border-slate-200 focus:border-sky-500 focus:outline-none bg-white" />
+            <label for="q3_4" class="block font-bold text-slate-800 mb-2">4. What happens when we burn fossil fuels?</label>
+            <input type="text" id="q3_4" name="q3_4" required placeholder="Write your answer from the text..." class="w-full p-3 rounded-xl border-2 border-slate-200 focus:border-sky-500 focus:outline-none bg-white" />
           </div>
         </div>
       </section>
@@ -346,11 +346,11 @@
             <h3 class="font-bold text-amber-700 text-lg">A.</h3>
             <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
               <p class="font-bold text-slate-800 mb-2">1. gas – <span class="underline decoration-amber-500 decoration-2">What's</span> – coal – the difference – between – and ?</p>
-              <input type="text" name="q5_a1" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+              <input type="text" id="q5_a1" name="q5_a1" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
             </div>
             <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
               <p class="font-bold text-slate-800 mb-2">2. Marsa Alam – <span class="underline decoration-amber-500 decoration-2">We</span> – for – a holiday – to – went.</p>
-              <input type="text" name="q5_a2" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+              <input type="text" id="q5_a2" name="q5_a2" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
             </div>
           </div>
 
@@ -358,11 +358,11 @@
             <h3 class="font-bold text-amber-700 text-lg">B.</h3>
             <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
               <p class="font-bold text-slate-800 mb-2">1. is – interested – <span class="underline decoration-amber-500 decoration-2">He</span> – in – very – dinosaurs.</p>
-              <input type="text" name="q5_b1" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+              <input type="text" id="q5_b1" name="q5_b1" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
             </div>
             <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
               <p class="font-bold text-slate-800 mb-2">2. were – <span class="underline decoration-amber-500 decoration-2">There</span> – bones – the mountains – dinosaur – in.</p>
-              <input type="text" name="q5_b2" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+              <input type="text" id="q5_b2" name="q5_b2" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
             </div>
           </div>
         </div>
@@ -370,7 +370,7 @@
 
       <!-- Submit Button -->
       <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-        <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white font-extrabold text-lg shadow-xl hover:opacity-95 transition transform hover:-translate-y-0.5 cursor-pointer">
+        <button type="submit" id="submitBtn" class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white font-extrabold text-lg shadow-xl hover:opacity-95 transition transform hover:-translate-y-0.5 cursor-pointer">
           Submit & Review Mistakes 🚀
         </button>
         <p class="text-sm text-slate-500 arabic-font">سيظهر لك تصحيح الأخطاء والإجابات النموذجية مباشرة هنا</p>
@@ -406,11 +406,16 @@
 
   <script>
     function normalizeText(str) {
-      return (str || '')
+      return String(str || '')
         .toLowerCase()
         .replace(/[?.!,']/g, '')
         .replace(/\s+/g, ' ')
         .trim();
+    }
+
+    function getCheckedRadioValue(name) {
+      const checked = document.querySelector('input[name="' + name + '"]:checked');
+      return checked ? checked.value : '';
     }
 
     const choiceLabels = {
@@ -422,100 +427,48 @@
       q4_4: { a: 'a. go', b: 'b. goes', c: 'c. has gone', d: 'd. went' }
     };
 
-    document.getElementById('quizForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      const formData = new FormData(e.target);
-      const studentName = document.getElementById('studentNameInput').value.trim();
+    const quizForm = document.getElementById('quizForm');
+    const resultBox = document.getElementById('resultBox');
+    const reviewList = document.getElementById('reviewList');
+    const scoreText = document.getElementById('scoreText');
+    const studentSummaryName = document.getElementById('studentSummaryName');
+    const retryBtn = document.getElementById('retryBtn');
 
+    quizForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const studentName = document.getElementById('studentNameInput').value.trim();
       let rawScore = 0;
       const maxRaw = 16;
       const total = 14;
       const reviewItems = [];
 
       function addCheck(label, userDisplay, isCorrect, correctDisplay) {
-        if (isCorrect) rawScore++;
-        reviewItems.push({ label, userDisplay, isCorrect, correctDisplay });
+        if (isCorrect) rawScore += 1;
+        reviewItems.push({
+          label: label,
+          userDisplay: userDisplay || '—',
+          isCorrect: Boolean(isCorrect),
+          correctDisplay: correctDisplay
+        });
       }
 
       // Dialogue (4)
-      const q2_1 = formData.get('q2_1');
-      addCheck('Dialogue (1)', q2_1 || '—', q2_1 === 'mountains', 'mountains');
+      const q2_1 = document.getElementById('q2_1').value;
+      addCheck('Dialogue (1)', q2_1, q2_1 === 'mountains', 'mountains');
 
-      const q2_2 = formData.get('q2_2');
-      addCheck('Dialogue (2)', q2_2 || '—', q2_2 === 'shovel', 'shovel');
+      const q2_2 = document.getElementById('q2_2').value;
+      addCheck('Dialogue (2)', q2_2, q2_2 === 'shovel', 'shovel');
 
-      const q2_3 = formData.get('q2_3');
-      addCheck('Dialogue (3)', q2_3 || '—', q2_3 === 'bones', 'bones');
+      const q2_3 = document.getElementById('q2_3').value;
+      addCheck('Dialogue (3)', q2_3, q2_3 === 'bones', 'bones');
 
-      const q2_4 = formData.get('q2_4');
-      addCheck('Dialogue (4)', q2_4 || '—', q2_4 === 'call', 'call');
+      const q2_4 = document.getElementById('q2_4').value;
+      addCheck('Dialogue (4)', q2_4, q2_4 === 'call', 'call');
 
       // Reading A (2)
-      const q3_1 = formData.get('q3_1');
-      addCheck('Text A.1 (Main idea)', choiceLabels.q3_1[q3_1] || '—', q3_1 === 'd', 'd. Natural resources');
+      const q3_1 = getCheckedRadioValue('q3_1');
+      addCheck('Text A.1 (Main idea)', choiceLabels.q3_1[q3_1], q3_1 === 'd', 'd. Natural resources');
 
-      const q3_2 = formData.get('q3_2');
-      addCheck('Text A.2 (Solar energy)', choiceLabels.q3_2[q3_2] || '—', q3_2 === 'b', 'b. renewable');
-
-      // Reading B (2)
-      const q3_3Raw = formData.get('q3_3') || '';
-      const q3_3Norm = normalizeText(q3_3Raw);
-      const q3_3Ok = q3_3Norm.includes('place') && q3_3Norm.includes('raw materials') && q3_3Norm.includes('ground');
-      addCheck('Text B.3 (What is a mine?)', q3_3Raw || '—', q3_3Ok, 'A place where we get raw materials from the ground.');
-
-      const q3_4Raw = formData.get('q3_4') || '';
-      const q3_4Norm = normalizeText(q3_4Raw);
-      const q3_4Ok = q3_4Norm.includes('gone forever');
-      addCheck('Text B.4 (Burn fossil fuels)', q3_4Raw || '—', q3_4Ok, 'They are gone forever.');
-
-      // Grammar MCQ (4)
-      const q4_1 = formData.get('q4_1');
-      addCheck('Choose 1', choiceLabels.q4_1[q4_1] || '—', q4_1 === 'd', 'd. drove');
-
-      const q4_2 = formData.get('q4_2');
-      addCheck('Choose 2', choiceLabels.q4_2[q4_2] || '—', q4_2 === 'b', 'b. is');
-
-      const q4_3 = formData.get('q4_3');
-      addCheck('Choose 3', choiceLabels.q4_3[q4_3] || '—', q4_3 === 'c', 'c. won');
-
-      const q4_4 = formData.get('q4_4');
-      addCheck('Choose 4', choiceLabels.q4_4[q4_4] || '—', q4_4 === 'd', 'd. went');
-
-      // Reorder (4)
-      const q5_a1Raw = formData.get('q5_a1') || '';
-      const q5_a1Norm = normalizeText(q5_a1Raw);
-      const q5_a1Ok =
-        q5_a1Norm === 'whats the difference between coal and gas' ||
-        q5_a1Norm === 'whats the difference between gas and coal';
-      addCheck("Reorder A.1", q5_a1Raw || '—', q5_a1Ok, "What's the difference between coal and gas?");
-
-      const q5_a2Raw = formData.get('q5_a2') || '';
-      const q5_a2Ok = normalizeText(q5_a2Raw) === 'we went to marsa alam for a holiday';
-      addCheck('Reorder A.2', q5_a2Raw || '—', q5_a2Ok, 'We went to Marsa Alam for a holiday.');
-
-      const q5_b1Raw = formData.get('q5_b1') || '';
-      const q5_b1Ok = normalizeText(q5_b1Raw) === 'he is very interested in dinosaurs';
-      addCheck('Reorder B.1', q5_b1Raw || '—', q5_b1Ok, 'He is very interested in dinosaurs.');
-
-      const q5_b2Raw = formData.get('q5_b2') || '';
-      const q5_b2Ok = normalizeText(q5_b2Raw) === 'there were dinosaur bones in the mountains';
-      addCheck('Reorder B.2', q5_b2Raw || '—', q5_b2Ok, 'There were dinosaur bones in the mountains.');
-
-      const score = Math.min(total, Math.round((rawScore / maxRaw) * total));
-      const percentage = Math.round((score / total) * 100);
-
-      const reviewList = document.getElementById('reviewList');
-      reviewList.innerHTML = reviewItems.map(item => `
-        <div class="p-4 rounded-2xl border-2 ${item.isCorrect ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/80 border-rose-200'}">
-          <div class="flex items-center justify-between gap-2 mb-1">
-            <span class="font-bold text-slate-800">${item.label}</span>
-            <span class="px-3 py-0.5 rounded-full text-xs font-extrabold ${item.isCorrect ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'}">
-              ${item.isCorrect ? 'Correct ✓' : 'Mistake ✗'}
-            </span>
-          </div>
-          <p class="text-sm text-slate-700"><strong>Your answer:</strong> ${item.userDisplay}</p>${!item.isCorrect ? `<p class="text-sm text-emerald-700 font-semibold mt-1"><strong>Correct answer:</strong> ${item.correctDisplay}</p>` : ''}
-        </div>
-      `).join('');
-
-      document.getElementById('studentSummaryName').textContent = studentName ? `Student: ${studentName}` : '';
-      document.getElementById('scoreText').textContent = `${score} /${
+      const q3_2 = getCheckedRadioValue('q3_2');
+      addCheck('Text A.
