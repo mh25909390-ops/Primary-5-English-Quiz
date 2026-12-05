@@ -75,12 +75,12 @@
       </div>
       <div class="flex items-center gap-3">
         <span class="px-4 py-1.5 rounded-full bg-amber-100 text-amber-800 text-sm font-bold">
-          Total Score: 16 Points
+          Total Score: 14 Points
         </span>
       </div>
     </div>
 
-    <!-- Quiz Form -->
+    <!-- Quiz Form (Starts at Question 2) -->
     <form id="quizForm" class="space-y-8">
 
       <!-- QUESTION 2: Dialogue -->
@@ -171,7 +171,6 @@
         <!-- Part A -->
         <h3 class="font-bold text-sky-700 text-lg mb-4">A. Choose the correct answer from a, b, c, or d.</h3>
         <div class="space-y-6 mb-8">
-          <!-- 3.A.1 -->
           <div class="p-4 rounded-2xl bg-slate-50">
             <p class="font-bold text-slate-800 mb-3">1. The main idea of the text is about " ................... ".</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -194,8 +193,294 @@
             </div>
           </div>
 
-          <!-- 3.A.2 -->
           <div class="p-4 rounded-2xl bg-slate-50">
             <p class="font-bold text-slate-800 mb-3">2. Solar energy is a ................... resource.</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div class="option-card">
+                <input type="radio" id="q3_2_a" name="q3_2" value="a" class="hidden" required>
+                <label for="q3_2_a" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium transition">a. non-renewable</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q3_2_b" name="q3_2" value="b" class="hidden">
+                <label for="q3_2_b" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium transition">b. renewable</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q3_2_c" name="q3_2" value="c" class="hidden">
+                <label for="q3_2_c" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium transition">c. harmful</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q3_2_d" name="q3_2" value="d" class="hidden">
+                <label for="q3_2_d" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium transition">d. man-made</label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B -->
+        <h3 class="font-bold text-sky-700 text-lg mb-4">B. Answer the following questions.</h3>
+        <div class="space-y-4">
+          <div class="p-4 rounded-2xl bg-slate-50">
+            <label class="block font-bold text-slate-800 mb-2">3. What is a mine?</label>
+            <input type="text" name="q3_3" required placeholder="Write your answer from the text..." class="w-full p-3 rounded-xl border-2 border-slate-200 focus:border-sky-500 focus:outline-none bg-white" />
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-50">
+            <label class="block font-bold text-slate-800 mb-2">4. What happens when we burn fossil fuels?</label>
+            <input type="text" name="q3_4" required placeholder="Write your answer from the text..." class="w-full p-3 rounded-xl border-2 border-slate-200 focus:border-sky-500 focus:outline-none bg-white" />
+          </div>
+        </div>
+      </section>
+
+      <!-- QUESTION 4: Choose the correct answer -->
+      <section class="bg-white rounded-3xl p-6 md:p-8 shadow-lg border-t-4 border-purple-500">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="w-9 h-9 rounded-xl bg-purple-600 text-white font-extrabold flex items-center justify-center shadow">4</span>
+          <h2 class="text-lg md:text-xl font-bold text-slate-800">
+            Choose the correct answer from a, b, c or d.
+          </h2>
+        </div>
+
+        <div class="space-y-6">
+          <div class="p-4 rounded-2xl bg-slate-50">
+            <p class="font-bold text-slate-800 mb-3">1. You wouldn't have so many accidents if you ................... more carefully.</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="option-card">
+                <input type="radio" id="q4_1_a" name="q4_1" value="a" class="hidden" required>
+                <label for="q4_1_a" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">a. 'd drive</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_1_b" name="q4_1" value="b" class="hidden">
+                <label for="q4_1_b" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">b. drives</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_1_c" name="q4_1" value="c" class="hidden">
+                <label for="q4_1_c" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">c. drive</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_1_d" name="q4_1" value="d" class="hidden">
+                <label for="q4_1_d" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">d. drove</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50">
+            <p class="font-bold text-slate-800 mb-3">2. I won't go outside if it ................... rainy.</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="option-card">
+                <input type="radio" id="q4_2_a" name="q4_2" value="a" class="hidden" required>
+                <label for="q4_2_a" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">a. had</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_2_b" name="q4_2" value="b" class="hidden">
+                <label for="q4_2_b" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">b. is</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_2_c" name="q4_2" value="c" class="hidden">
+                <label for="q4_2_c" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">c. were</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_2_d" name="q4_2" value="d" class="hidden">
+                <label for="q4_2_d" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">d. was</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50">
+            <p class="font-bold text-slate-800 mb-3">3. He would be happy if he ................... the gold medal.</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="option-card">
+                <input type="radio" id="q4_3_a" name="q4_3" value="a" class="hidden" required>
+                <label for="q4_3_a" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">a. wins</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_3_b" name="q4_3" value="b" class="hidden">
+                <label for="q4_3_b" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">b. is winning</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_3_c" name="q4_3" value="c" class="hidden">
+                <label for="q4_3_c" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">c. won</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_3_d" name="q4_3" value="d" class="hidden">
+                <label for="q4_3_d" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">d. win</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50">
+            <p class="font-bold text-slate-800 mb-3">4. If Omar ................... to class, he would learn more.</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="option-card">
+                <input type="radio" id="q4_4_a" name="q4_4" value="a" class="hidden" required>
+                <label for="q4_4_a" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">a. go</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_4_b" name="q4_4" value="b" class="hidden">
+                <label for="q4_4_b" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">b. goes</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_4_c" name="q4_4" value="c" class="hidden">
+                <label for="q4_4_c" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">c. has gone</label>
+              </div>
+              <div class="option-card">
+                <input type="radio" id="q4_4_d" name="q4_4" value="d" class="hidden">
+                <label for="q4_4_d" class="block cursor-pointer p-3 rounded-xl border-2 border-slate-200 bg-white font-medium text-center transition">d. went</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUESTION 5: Reorder -->
+      <section class="bg-white rounded-3xl p-6 md:p-8 shadow-lg border-t-4 border-amber-500">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="w-9 h-9 rounded-xl bg-amber-500 text-white font-extrabold flex items-center justify-center shadow">5</span>
+          <h2 class="text-lg md:text-xl font-bold text-slate-800">
+            Put the words in the correct order to make sentences.
+          </h2>
+        </div>
+
+        <div class="space-y-6">
+          <div class="space-y-4">
+            <h3 class="font-bold text-amber-700 text-lg">A.</h3>
+            <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+              <p class="font-bold text-slate-800 mb-2">1. gas – <span class="underline decoration-amber-500 decoration-2">What's</span> – coal – the difference – between – and ?</p>
+              <input type="text" name="q5_a1" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+              <p class="font-bold text-slate-800 mb-2">2. Marsa Alam – <span class="underline decoration-amber-500 decoration-2">We</span> – for – a holiday – to – went.</p>
+              <input type="text" name="q5_a2" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <h3 class="font-bold text-amber-700 text-lg">B.</h3>
+            <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+              <p class="font-bold text-slate-800 mb-2">1. is – interested – <span class="underline decoration-amber-500 decoration-2">He</span> – in – very – dinosaurs.</p>
+              <input type="text" name="q5_b1" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+              <p class="font-bold text-slate-800 mb-2">2. were – <span class="underline decoration-amber-500 decoration-2">There</span> – bones – the mountains – dinosaur – in.</p>
+              <input type="text" name="q5_b2" required placeholder="Type the complete sentence..." class="w-full p-3 rounded-xl border-2 border-amber-200 focus:border-amber-500 focus:outline-none bg-white" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Submit Button -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+        <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white font-extrabold text-lg shadow-xl hover:opacity-95 transition transform hover:-translate-y-0.5 cursor-pointer">
+          Submit Quiz & View Score 🚀
+        </button>
+        <p class="text-sm text-slate-500 arabic-font">سيتم حفظ نتيجتك وتوجيهك لصفحة النتيجة مباشرة</p>
+      </div>
+    </form>
+
+    <!-- Result Card -->
+    <div id="resultBox" class="hidden rounded-3xl bg-white p-8 shadow-2xl border-4 border-emerald-400 text-center space-y-4">
+      <div class="text-5xl">🏆</div>
+      <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800">Quiz Completed!</h2>
+      <p id="scoreText" class="text-3xl font-black text-indigo-600"></p>
+      <p class="text-slate-600 arabic-font">تم تسجيل درجتك بنجاح! جاري تحويلك إلى صفحة المتابعة...</p>
+      <div class="pt-2">
+        <a href="student-progress.html" class="inline-block px-6 py-3 rounded-xl bg-emerald-600 text-white font-bold hover:bg-emerald-700 transition">
+          الانتقال الآن إلى صفحة المتابعة
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const savedStudent = JSON.parse(localStorage.getItem('currentStudent') || '{}');
+    if (savedStudent.name) {
+      document.getElementById('studentNameDisplay').textContent = savedStudent.name;
+    }
+
+    function normalizeText(str) {
+      return str
+        .toLowerCase()
+        .replace(/[?.!,']/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    document.getElementById('quizForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const formData = new FormData(e.target);
+      let rawScore = 0;
+      const maxRaw = 16;
+      const total = 14;
+
+      // Question 2: Dialogue
+      if (formData.get('q2_1') === 'mountains') rawScore++;
+      if (formData.get('q2_2') === 'shovel') rawScore++;
+      if (formData.get('q2_3') === 'bones') rawScore++;
+      if (formData.get('q2_4') === 'call') rawScore++;
+
+      // Question 3A: Passage MCQ
+      if (formData.get('q3_1') === 'd') rawScore++;
+      if (formData.get('q3_2') === 'b') rawScore++;
+
+      // Question 3B: Passage Open Questions
+      const q3_3 = normalizeText(formData.get('q3_3') || '');
+      if (q3_3.includes('place') && q3_3.includes('raw materials') && q3_3.includes('ground')) {
+        rawScore++;
+      }
+
+      const q3_4 = normalizeText(formData.get('q3_4') || '');
+      if (q3_4.includes('gone forever')) {
+        rawScore++;
+      }
+
+      // Question 4: Grammar MCQ
+      if (formData.get('q4_1') === 'd') rawScore++;
+      if (formData.get('q4_2') === 'b') rawScore++;
+      if (formData.get('q4_3') === 'c') rawScore++;
+      if (formData.get('q4_4') === 'd') rawScore++;
+
+      // Question 5: Reorder
+      const ans5_a1 = normalizeText(formData.get('q5_a1') || '');
+      const ans5_a2 = normalizeText(formData.get('q5_a2') || '');
+      const ans5_b1 = normalizeText(formData.get('q5_b1') || '');
+      const ans5_b2 = normalizeText(formData.get('q5_b2') || '');
+
+      if (
+        ans5_a1 === 'whats the difference between coal and gas' ||
+        ans5_a1 === 'whats the difference between gas and coal'
+      ) rawScore++;
+
+      if (ans5_a2 === 'we went to marsa alam for a holiday') rawScore++;
+      if (ans5_b1 === 'he is very interested in dinosaurs') rawScore++;
+      if (ans5_b2 === 'there were dinosaur bones in the mountains') rawScore++;
+
+      // Convert score out of 16 to final score out of 14
+      const score = Math.min(total, Math.round((rawScore / maxRaw) * total));
+      const percentage = Math.round((score / total) * 100);
+
+      const quizResult = {
+        quizTitle: 'Primary 5 - Unit Quiz (Natural Resources & If Conditionals)',
+        score: score,
+        total: total,
+        rawScore: rawScore,
+        rawTotal: maxRaw,
+        percentage: percentage,
+        date: new Date().toISOString()
+      };
+
+      const history = JSON.parse(localStorage.getItem('quizResults') || '[]');
+      history.push(quizResult);
+      localStorage.setItem('quizResults', JSON.stringify(history));
+      localStorage.setItem('lastQuizResult', JSON.stringify(quizResult));
+
+      document.getElementById('quizForm').classList.add('hidden');
+      const resultBox = document.getElementById('resultBox');
+      resultBox.classList.remove('hidden');
+      document.getElementById('scoreText').textContent = `${score} / ${total} (${percentage}%)`;
+
+      setTimeout(() => {
+        window.location.href = 'student-progress.html';
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
