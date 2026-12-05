@@ -43,13 +43,13 @@
           </div>
           <div>
             <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-xs font-semibold tracking-wider uppercase mb-2">
-              El Husseiny English Platform
+              Independent Interactive Quiz
             </span>
             <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight">
               Mr. Mohamed Hussein
             </h1>
             <p class="text-indigo-100 text-sm md:text-base mt-1 font-medium">
-              Primary 5 — English Interactive Quiz
+              Primary 5 — English Quiz & Instant Mistake Review
             </p>
           </div>
         </div>
@@ -64,13 +64,18 @@
       </div>
     </header>
 
-    <!-- Student Info Bar -->
+    <!-- Student Optional Name & Total Score Bar -->
     <div class="bg-white rounded-2xl p-4 shadow-md border border-indigo-100 flex flex-wrap items-center justify-between gap-4">
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-3 flex-1 min-w-[220px]">
         <span class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold text-lg">🎓</span>
-        <div>
-          <p class="text-xs text-slate-400 font-semibold uppercase">Student Name</p>
-          <p id="studentNameDisplay" class="font-bold text-slate-800">Student</p>
+        <div class="flex-1">
+          <label for="studentNameInput" class="block text-xs text-slate-400 font-semibold uppercase">Student Name (Optional)</label>
+          <input 
+            type="text" 
+            id="studentNameInput" 
+            placeholder="Enter student name..." 
+            class="w-full mt-0.5 px-3 py-1.5 rounded-xl border border-slate-200 focus:border-indigo-500 focus:outline-none text-sm font-semibold text-slate-800"
+          />
         </div>
       </div>
       <div class="flex items-center gap-3">
@@ -92,7 +97,6 @@
           </h2>
         </div>
 
-        <!-- Word Bank -->
         <div class="flex flex-wrap items-center justify-center gap-2 md:gap-3 bg-emerald-50 border-2 border-dashed border-emerald-300 rounded-2xl p-4 mb-6">
           <span class="px-4 py-1.5 rounded-xl bg-white text-emerald-700 font-bold shadow-sm border border-emerald-200">bones</span>
           <span class="px-4 py-1.5 rounded-xl bg-white text-emerald-700 font-bold shadow-sm border border-emerald-200">heavy</span>
@@ -168,7 +172,6 @@
           "A mine is a place where we get raw materials from the ground, like gold and coal. These things are called natural resources. We use natural resources from nature to make what we need. There are two types of resources. Renewable resources, like solar energy, naturally come back. But coal is non-renewable. When we burn fossil fuels like coal, they are gone forever. Also, these resources have different states. Coal is a solid and it has a fixed shape you can hold. Gases are different because they move around, change shape, and sometimes have a pale color. Liquids don't have a fixed shape."
         </div>
 
-        <!-- Part A -->
         <h3 class="font-bold text-sky-700 text-lg mb-4">A. Choose the correct answer from a, b, c, or d.</h3>
         <div class="space-y-6 mb-8">
           <div class="p-4 rounded-2xl bg-slate-50">
@@ -216,7 +219,6 @@
           </div>
         </div>
 
-        <!-- Part B -->
         <h3 class="font-bold text-sky-700 text-lg mb-4">B. Answer the following questions.</h3>
         <div class="space-y-4">
           <div class="p-4 rounded-2xl bg-slate-50">
@@ -369,117 +371,151 @@
       <!-- Submit Button -->
       <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
         <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white font-extrabold text-lg shadow-xl hover:opacity-95 transition transform hover:-translate-y-0.5 cursor-pointer">
-          Submit Quiz & View Score 🚀
+          Submit & Review Mistakes 🚀
         </button>
-        <p class="text-sm text-slate-500 arabic-font">سيتم حفظ نتيجتك وتوجيهك لصفحة النتيجة مباشرة</p>
+        <p class="text-sm text-slate-500 arabic-font">سيظهر لك تصحيح الأخطاء والإجابات النموذجية مباشرة هنا</p>
       </div>
     </form>
 
-    <!-- Result Card -->
-    <div id="resultBox" class="hidden rounded-3xl bg-white p-8 shadow-2xl border-4 border-emerald-400 text-center space-y-4">
-      <div class="text-5xl">🏆</div>
-      <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800">Quiz Completed!</h2>
-      <p id="scoreText" class="text-3xl font-black text-indigo-600"></p>
-      <p class="text-slate-600 arabic-font">تم تسجيل درجتك بنجاح! جاري تحويلك إلى صفحة المتابعة...</p>
-      <div class="pt-2">
-        <a href="student-progress.html" class="inline-block px-6 py-3 rounded-xl bg-emerald-600 text-white font-bold hover:bg-emerald-700 transition">
-          الانتقال الآن إلى صفحة المتابعة
-        </a>
+    <!-- Independent Result & Mistake Review Section -->
+    <div id="resultBox" class="hidden rounded-3xl bg-white p-6 md:p-8 shadow-2xl border-4 border-emerald-400 space-y-6">
+      <div class="text-center space-y-2 border-b border-slate-100 pb-6">
+        <div class="text-5xl">🏆</div>
+        <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800">Quiz Result & Mistake Review</h2>
+        <p id="studentSummaryName" class="text-slate-600 font-semibold"></p>
+        <p id="scoreText" class="text-3xl font-black text-indigo-600"></p>
+      </div>
+
+      <div>
+        <h3 class="text-lg md:text-xl font-extrabold text-slate-800 mb-4 arabic-font">مراجعة الإجابات وتصحيح الأخطاء:</h3>
+        <div id="reviewList" class="space-y-3"></div>
+      </div>
+
+      <div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+        <button 
+          type="button" 
+          id="retryBtn" 
+          class="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold shadow-lg hover:opacity-95 transition cursor-pointer"
+        >
+          Try Quiz Again 🔄
+        </button>
       </div>
     </div>
 
   </div>
 
   <script>
-    const savedStudent = JSON.parse(localStorage.getItem('currentStudent') || '{}');
-    if (savedStudent.name) {
-      document.getElementById('studentNameDisplay').textContent = savedStudent.name;
-    }
-
     function normalizeText(str) {
-      return str
+      return (str || '')
         .toLowerCase()
         .replace(/[?.!,']/g, '')
         .replace(/\s+/g, ' ')
         .trim();
     }
 
+    const choiceLabels = {
+      q3_1: { a: 'a. Mountains', b: 'b. Electricity', c: 'c. Healthy food', d: 'd. Natural resources' },
+      q3_2: { a: 'a. non-renewable', b: 'b. renewable', c: 'c. harmful', d: 'd. man-made' },
+      q4_1: { a: "a. 'd drive", b: 'b. drives', c: 'c. drive', d: 'd. drove' },
+      q4_2: { a: 'a. had', b: 'b. is', c: 'c. were', d: 'd. was' },
+      q4_3: { a: 'a. wins', b: 'b. is winning', c: 'c. won', d: 'd. win' },
+      q4_4: { a: 'a. go', b: 'b. goes', c: 'c. has gone', d: 'd. went' }
+    };
+
     document.getElementById('quizForm').addEventListener('submit', function(e) {
       e.preventDefault();
       const formData = new FormData(e.target);
+      const studentName = document.getElementById('studentNameInput').value.trim();
+
       let rawScore = 0;
       const maxRaw = 16;
       const total = 14;
+      const reviewItems = [];
 
-      // Dialogue
-      if (formData.get('q2_1') === 'mountains') rawScore++;
-      if (formData.get('q2_2') === 'shovel') rawScore++;
-      if (formData.get('q2_3') === 'bones') rawScore++;
-      if (formData.get('q2_4') === 'call') rawScore++;
-
-      // Passage MCQ
-      if (formData.get('q3_1') === 'd') rawScore++;
-      if (formData.get('q3_2') === 'b') rawScore++;
-
-      // Passage Open Questions
-      const q3_3 = normalizeText(formData.get('q3_3') || '');
-      if (q3_3.includes('place') && q3_3.includes('raw materials') && q3_3.includes('ground')) {
-        rawScore++;
+      function addCheck(label, userDisplay, isCorrect, correctDisplay) {
+        if (isCorrect) rawScore++;
+        reviewItems.push({ label, userDisplay, isCorrect, correctDisplay });
       }
 
-      const q3_4 = normalizeText(formData.get('q3_4') || '');
-      if (q3_4.includes('gone forever')) {
-        rawScore++;
-      }
+      // Dialogue (4)
+      const q2_1 = formData.get('q2_1');
+      addCheck('Dialogue (1)', q2_1 || '—', q2_1 === 'mountains', 'mountains');
 
-      // Grammar MCQ
-      if (formData.get('q4_1') === 'd') rawScore++;
-      if (formData.get('q4_2') === 'b') rawScore++;
-      if (formData.get('q4_3') === 'c') rawScore++;
-      if (formData.get('q4_4') === 'd') rawScore++;
+      const q2_2 = formData.get('q2_2');
+      addCheck('Dialogue (2)', q2_2 || '—', q2_2 === 'shovel', 'shovel');
 
-      // Reorder
-      const ans5_a1 = normalizeText(formData.get('q5_a1') || '');
-      const ans5_a2 = normalizeText(formData.get('q5_a2') || '');
-      const ans5_b1 = normalizeText(formData.get('q5_b1') || '');
-      const ans5_b2 = normalizeText(formData.get('q5_b2') || '');
+      const q2_3 = formData.get('q2_3');
+      addCheck('Dialogue (3)', q2_3 || '—', q2_3 === 'bones', 'bones');
 
-      if (
-        ans5_a1 === 'whats the difference between coal and gas' ||
-        ans5_a1 === 'whats the difference between gas and coal'
-      ) rawScore++;
+      const q2_4 = formData.get('q2_4');
+      addCheck('Dialogue (4)', q2_4 || '—', q2_4 === 'call', 'call');
 
-      if (ans5_a2 === 'we went to marsa alam for a holiday') rawScore++;
-      if (ans5_b1 === 'he is very interested in dinosaurs') rawScore++;
-      if (ans5_b2 === 'there were dinosaur bones in the mountains') rawScore++;
+      // Reading A (2)
+      const q3_1 = formData.get('q3_1');
+      addCheck('Text A.1 (Main idea)', choiceLabels.q3_1[q3_1] || '—', q3_1 === 'd', 'd. Natural resources');
+
+      const q3_2 = formData.get('q3_2');
+      addCheck('Text A.2 (Solar energy)', choiceLabels.q3_2[q3_2] || '—', q3_2 === 'b', 'b. renewable');
+
+      // Reading B (2)
+      const q3_3Raw = formData.get('q3_3') || '';
+      const q3_3Norm = normalizeText(q3_3Raw);
+      const q3_3Ok = q3_3Norm.includes('place') && q3_3Norm.includes('raw materials') && q3_3Norm.includes('ground');
+      addCheck('Text B.3 (What is a mine?)', q3_3Raw || '—', q3_3Ok, 'A place where we get raw materials from the ground.');
+
+      const q3_4Raw = formData.get('q3_4') || '';
+      const q3_4Norm = normalizeText(q3_4Raw);
+      const q3_4Ok = q3_4Norm.includes('gone forever');
+      addCheck('Text B.4 (Burn fossil fuels)', q3_4Raw || '—', q3_4Ok, 'They are gone forever.');
+
+      // Grammar MCQ (4)
+      const q4_1 = formData.get('q4_1');
+      addCheck('Choose 1', choiceLabels.q4_1[q4_1] || '—', q4_1 === 'd', 'd. drove');
+
+      const q4_2 = formData.get('q4_2');
+      addCheck('Choose 2', choiceLabels.q4_2[q4_2] || '—', q4_2 === 'b', 'b. is');
+
+      const q4_3 = formData.get('q4_3');
+      addCheck('Choose 3', choiceLabels.q4_3[q4_3] || '—', q4_3 === 'c', 'c. won');
+
+      const q4_4 = formData.get('q4_4');
+      addCheck('Choose 4', choiceLabels.q4_4[q4_4] || '—', q4_4 === 'd', 'd. went');
+
+      // Reorder (4)
+      const q5_a1Raw = formData.get('q5_a1') || '';
+      const q5_a1Norm = normalizeText(q5_a1Raw);
+      const q5_a1Ok =
+        q5_a1Norm === 'whats the difference between coal and gas' ||
+        q5_a1Norm === 'whats the difference between gas and coal';
+      addCheck("Reorder A.1", q5_a1Raw || '—', q5_a1Ok, "What's the difference between coal and gas?");
+
+      const q5_a2Raw = formData.get('q5_a2') || '';
+      const q5_a2Ok = normalizeText(q5_a2Raw) === 'we went to marsa alam for a holiday';
+      addCheck('Reorder A.2', q5_a2Raw || '—', q5_a2Ok, 'We went to Marsa Alam for a holiday.');
+
+      const q5_b1Raw = formData.get('q5_b1') || '';
+      const q5_b1Ok = normalizeText(q5_b1Raw) === 'he is very interested in dinosaurs';
+      addCheck('Reorder B.1', q5_b1Raw || '—', q5_b1Ok, 'He is very interested in dinosaurs.');
+
+      const q5_b2Raw = formData.get('q5_b2') || '';
+      const q5_b2Ok = normalizeText(q5_b2Raw) === 'there were dinosaur bones in the mountains';
+      addCheck('Reorder B.2', q5_b2Raw || '—', q5_b2Ok, 'There were dinosaur bones in the mountains.');
 
       const score = Math.min(total, Math.round((rawScore / maxRaw) * total));
       const percentage = Math.round((score / total) * 100);
 
-      const quizResult = {
-        quizTitle: 'Primary 5 - Unit Quiz (Natural Resources & If Conditionals)',
-        score: score,
-        total: total,
-        rawScore: rawScore,
-        rawTotal: maxRaw,
-        percentage: percentage,
-        date: new Date().toISOString()
-      };
+      const reviewList = document.getElementById('reviewList');
+      reviewList.innerHTML = reviewItems.map(item => `
+        <div class="p-4 rounded-2xl border-2 ${item.isCorrect ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/80 border-rose-200'}">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="font-bold text-slate-800">${item.label}</span>
+            <span class="px-3 py-0.5 rounded-full text-xs font-extrabold ${item.isCorrect ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'}">
+              ${item.isCorrect ? 'Correct ✓' : 'Mistake ✗'}
+            </span>
+          </div>
+          <p class="text-sm text-slate-700"><strong>Your answer:</strong> ${item.userDisplay}</p>${!item.isCorrect ? `<p class="text-sm text-emerald-700 font-semibold mt-1"><strong>Correct answer:</strong> ${item.correctDisplay}</p>` : ''}
+        </div>
+      `).join('');
 
-      const history = JSON.parse(localStorage.getItem('quizResults') || '[]');
-      history.push(quizResult);
-      localStorage.setItem('quizResults', JSON.stringify(history));
-      localStorage.setItem('lastQuizResult', JSON.stringify(quizResult));
-
-      document.getElementById('quizForm').classList.add('hidden');
-      const resultBox = document.getElementById('resultBox');
-      resultBox.classList.remove('hidden');
-      document.getElementById('scoreText').textContent = `${score} / ${total} (${percentage}%)`;
-
-      setTimeout(() => {
-        window.location.href = 'student-progress.html';
-      }, 3000);
-    });
-  </script>
-</body>
-</html>
+      document.getElementById('studentSummaryName').textContent = studentName ? `Student: ${studentName}` : '';
+      document.getElementById('scoreText').textContent = `${score} /${
