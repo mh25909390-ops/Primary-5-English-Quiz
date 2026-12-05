@@ -80,13 +80,13 @@
       </div>
     </div>
 
-    <!-- Quiz Form (Starts at Question 2) -->
+    <!-- Quiz Form -->
     <form id="quizForm" class="space-y-8">
 
-      <!-- QUESTION 2: Dialogue -->
+      <!-- QUESTION 1: Dialogue -->
       <section class="bg-white rounded-3xl p-6 md:p-8 shadow-lg border-t-4 border-emerald-500">
         <div class="flex items-center gap-3 mb-4">
-          <span class="w-9 h-9 rounded-xl bg-emerald-500 text-white font-extrabold flex items-center justify-center shadow">2</span>
+          <span class="w-9 h-9 rounded-xl bg-emerald-500 text-white font-extrabold flex items-center justify-center shadow">1</span>
           <h2 class="text-lg md:text-xl font-bold text-slate-800">
             Read and complete the following dialogue with the words from the list.
           </h2>
@@ -155,10 +155,10 @@
         </div>
       </section>
 
-      <!-- QUESTION 3: Reading Comprehension -->
+      <!-- QUESTION 2: Reading Comprehension -->
       <section class="bg-white rounded-3xl p-6 md:p-8 shadow-lg border-t-4 border-sky-500">
         <div class="flex items-center gap-3 mb-4">
-          <span class="w-9 h-9 rounded-xl bg-sky-500 text-white font-extrabold flex items-center justify-center shadow">3</span>
+          <span class="w-9 h-9 rounded-xl bg-sky-500 text-white font-extrabold flex items-center justify-center shadow">2</span>
           <h2 class="text-lg md:text-xl font-bold text-slate-800">
             Read the following text and answer the questions.
           </h2>
@@ -230,10 +230,10 @@
         </div>
       </section>
 
-      <!-- QUESTION 4: Choose the correct answer -->
+      <!-- QUESTION 3: Choose the correct answer -->
       <section class="bg-white rounded-3xl p-6 md:p-8 shadow-lg border-t-4 border-purple-500">
         <div class="flex items-center gap-3 mb-6">
-          <span class="w-9 h-9 rounded-xl bg-purple-600 text-white font-extrabold flex items-center justify-center shadow">4</span>
+          <span class="w-9 h-9 rounded-xl bg-purple-600 text-white font-extrabold flex items-center justify-center shadow">3</span>
           <h2 class="text-lg md:text-xl font-bold text-slate-800">
             Choose the correct answer from a, b, c or d.
           </h2>
@@ -330,10 +330,10 @@
         </div>
       </section>
 
-      <!-- QUESTION 5: Reorder -->
+      <!-- QUESTION 4: Reorder -->
       <section class="bg-white rounded-3xl p-6 md:p-8 shadow-lg border-t-4 border-amber-500">
         <div class="flex items-center gap-3 mb-6">
-          <span class="w-9 h-9 rounded-xl bg-amber-500 text-white font-extrabold flex items-center justify-center shadow">5</span>
+          <span class="w-9 h-9 rounded-xl bg-amber-500 text-white font-extrabold flex items-center justify-center shadow">4</span>
           <h2 class="text-lg md:text-xl font-bold text-slate-800">
             Put the words in the correct order to make sentences.
           </h2>
@@ -411,17 +411,17 @@
       const maxRaw = 16;
       const total = 14;
 
-      // Question 2: Dialogue
+      // Dialogue
       if (formData.get('q2_1') === 'mountains') rawScore++;
       if (formData.get('q2_2') === 'shovel') rawScore++;
       if (formData.get('q2_3') === 'bones') rawScore++;
       if (formData.get('q2_4') === 'call') rawScore++;
 
-      // Question 3A: Passage MCQ
+      // Passage MCQ
       if (formData.get('q3_1') === 'd') rawScore++;
       if (formData.get('q3_2') === 'b') rawScore++;
 
-      // Question 3B: Passage Open Questions
+      // Passage Open Questions
       const q3_3 = normalizeText(formData.get('q3_3') || '');
       if (q3_3.includes('place') && q3_3.includes('raw materials') && q3_3.includes('ground')) {
         rawScore++;
@@ -432,13 +432,13 @@
         rawScore++;
       }
 
-      // Question 4: Grammar MCQ
+      // Grammar MCQ
       if (formData.get('q4_1') === 'd') rawScore++;
       if (formData.get('q4_2') === 'b') rawScore++;
       if (formData.get('q4_3') === 'c') rawScore++;
       if (formData.get('q4_4') === 'd') rawScore++;
 
-      // Question 5: Reorder
+      // Reorder
       const ans5_a1 = normalizeText(formData.get('q5_a1') || '');
       const ans5_a2 = normalizeText(formData.get('q5_a2') || '');
       const ans5_b1 = normalizeText(formData.get('q5_b1') || '');
@@ -453,7 +453,6 @@
       if (ans5_b1 === 'he is very interested in dinosaurs') rawScore++;
       if (ans5_b2 === 'there were dinosaur bones in the mountains') rawScore++;
 
-      // Convert score out of 16 to final score out of 14
       const score = Math.min(total, Math.round((rawScore / maxRaw) * total));
       const percentage = Math.round((score / total) * 100);
 
